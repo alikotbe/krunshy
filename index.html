@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كرانشي | أطيب بروست بسعر يناسبك</title>
+<meta name="description" content="كرانشي: بروست مقرمش وساندويتشات وبطاطس بتوصيل سريع.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#home">كرانشي</a>
+  <nav class="nav" aria-label="القائمة الرئيسية">
+    <a href="#home">الرئيسية</a><a href="#menu">المنيو</a><a href="#offers">العروض</a><a href="#branches">الفروع</a>
+  </nav>
+  <a class="btn y" href="tel:19000">اطلب الآن</a>
+  <button class="burger" id="open" aria-label="فتح القائمة" aria-expanded="false" aria-controls="drawer">
+    <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+</div></header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="top"><div class="wrap">
+    <a class="logo" href="#home">كرانشي</a>
+    <button class="burger" id="close" aria-label="إغلاق القائمة"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div></div>
+  <nav><a href="#home">الرئيسية</a><a href="#menu">المنيو</a><a href="#offers">العروض</a><a href="#branches">الفروع</a></nav>
+  <a class="tel" href="tel:19000">للطلب: 19000</a>
+  <a class="btn" href="tel:19000">اطلب الآن</a>
+</div>
+
+<main>
+  <section class="hero" id="home"><div class="wrap">
+    <div>
+      <h1>طعم يقرمش</h1>
+      <p>أطيب بروست بسعر يناسبك</p>
+      <div class="cta"><a class="btn" href="tel:19000">اطلب الآن</a><a class="btn alt" href="#menu">شوف المنيو</a></div>
+    </div>
+    <div class="ph hero-img"><img src="images/hero.jpg" alt="وجبة بروست مقرمش مع بطاطس وكاتشب" fetchpriority="high" onerror="this.hidden=true"></div>
+  </div></section>
+
+  <section class="wrap" id="menu">
+    <h2>الأكثر طلبًا</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="ph"><img src="images/crispy.jpg" alt="بروست 4 قطع" loading="lazy" onerror="this.hidden=true"></div>
+        <div class="in"><h3>بروست 4 قطع</h3><div class="row"><span class="price">105 ج.م</span><button class="add" aria-label="إضافة بروست 4 قطع">+</button></div></div>
+      </article>
+      <article class="card">
+        <div class="ph"><img src="images/sandwich.jpg" alt="ساندويتش كرانشي" loading="lazy" onerror="this.hidden=true"></div>
+        <div class="in"><h3>ساندويتش كرانشي</h3><div class="row"><span class="price">55 ج.م</span><button class="add" aria-label="إضافة ساندويتش كرانشي">+</button></div></div>
+      </article>
+      <article class="card">
+        <div class="ph"><img src="images/fries.jpg" alt="بطاطس مقرمشة" loading="lazy" onerror="this.hidden=true"></div>
+        <div class="in"><h3>بطاطس مقرمشة</h3><div class="row"><span class="price">30 ج.م</span><button class="add" aria-label="إضافة بطاطس مقرمشة">+</button></div></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="offers">
+    <div class="banner"><h2>وجبة الأسرة بخصم 25%</h2><p>تكفي 4 أفراد</p></div>
+  </section>
+
+  <section class="wrap">
+    <h2>ليه كرانشي؟</h2>
+    <div class="feats">
+      <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="14.5" cy="9.5" r="6"/><path d="M10 14l-5.5 5.5"/><circle cx="4" cy="20" r="1.5"/></svg></div><div><h3>دجاج طازج</h3><p>يوميًا</p></div></div>
+      <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3>توصيل سريع</h3><p>خلال 30 دقيقة</p></div></div>
+      <div class="feat"><div class="ic"><svg viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1-2.1-.2-4 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></div><div><h3>توابل خاصة</h3><p>سر الطعم</p></div></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="branches">
+    <div class="branch">
+      <div class="in"><h2>فروعنا</h2><p>فرع وسط البلد</p><p>فرع الجامعة</p><a class="tel" href="tel:19000">للطلب: 19000</a></div>
+      <div class="ph"><img src="images/branches.jpg" alt="خريطة عليها دبابيس حمراء" loading="lazy" onerror="this.hidden=true"></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>آراء العملاء</h2>
+    <div class="revs">
+      <article class="rev"><div class="stars" role="img" aria-label="5 من 5">★★★★★</div><p>مقرمش بجد</p><span>محمود</span></article>
+      <article class="rev"><div class="stars" role="img" aria-label="5 من 5">★★★★★</div><p>توصيل سريع جدًا</p><span>منى</span></article>
+      <article class="rev"><div class="stars" role="img" aria-label="5 من 5">★★★★★</div><p>أحلى بروست جربته</p><span>أحمد</span></article>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <div><div class="logo">كرانشي</div><p>تابعنا على السوشيال</p><p><a href="#">فيسبوك</a> | <a href="#">إنستجرام</a> | <a href="#">تيك توك</a></p></div>
+  <div><h3>روابط</h3><ul><li><a href="#home">الرئيسية</a></li><li><a href="#menu">المنيو</a></li><li><a href="#offers">العروض</a></li><li><a href="#branches">الفروع</a></li></ul></div>
+  <div><h3>ساعات العمل</h3><p>12 ظهرًا – 2 ص</p></div>
+  <p class="copy">© 2026 كرانشي. تصميم تجريبي لأغراض البورتفوليو.</p>
+</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
